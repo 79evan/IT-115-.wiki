@@ -1,4 +1,4 @@
 # Welcome to the IT-115 Wiki!
 ## Group Wiki on AI
 
-Need link to Wiki
+[Table of Contents](https://github.com/79evan/IT-115-/wiki/TOC#ai-table-of-contents)
