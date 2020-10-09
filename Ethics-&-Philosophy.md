@@ -1,1 +1,1 @@
-text
+The fast paced development of Artificial Intelligence offers us few ethical issues. 
