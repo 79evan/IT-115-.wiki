@@ -6,6 +6,8 @@ Unlikely or without a plausible explanation of how this took place
 ## Utopian
 Optimistic visions of the future of artificial intelligence are possible in science fiction. One of the best-known is Iain Banks's Culture series of novels, which portray a utopian, post-scarcity space society of humanoids, aliens, and advanced beings with artificial intelligence living in socialist habitats across the Milky Way.
 
+<img src="https://m.media-amazon.com/images/M/MV5BMTQzYWYwYjctY2JhZS00NTYzLTllM2UtZWY5ZTk0NmYwYzIyXkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_.jpg" width=100>
+
 ## Dystopian
 Among the many possible dystopian scenarios involving artificial intelligence, robots may usurp control over civilization from humans, forcing them into submission, hiding, or extinction. 
 
