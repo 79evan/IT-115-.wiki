@@ -20,6 +20,7 @@ The motive behind the AI revolution is often more than the simple quest for powe
 
 ### Human dominance
 In other scenarios, humanity is able to keep control over the Earth, whether by banning AI, by designing robots to be submissive (as in Asimov's works), or by having humans merge with robots. 
+
 <img src="https://m.media-amazon.com/images/M/MV5BNWU2NzEyMDYtM2MyOS00OGM3LWFkNzAtMzRiNzE2ZjU5ZTljXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_UY1200_CR85,0,630,1200_AL_.jpg" width=100>
 
 ### Frankenstein complex
