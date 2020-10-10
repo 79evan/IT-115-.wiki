@@ -3,6 +3,6 @@
 
 [Table of Contents](https://github.com/79evan/IT-115-/wiki/TOC#ai-table-of-contents)
 
-[Page for Dami](https://github.com/79evan/IT-115-/wiki/Page-for-Dami)
+[Ethics & Philosophy](https://github.com/79evan/IT-115-/wiki/Ethics-&-Philosophy)
 
 [Benefits & Challenges](https://github.com/79evan/IT-115-/wiki/Benefits-&-Challenges)
