@@ -1,7 +1,7 @@
 The notion of advanced robots with human-like intelligence dates back at least to 1872 with Samuel Butler and his novel Erewhon. This drew on an earlier (1863) article of his, "Darwin among the Machines", where he raised the question of the evolution of consciousness among self-replicating machines that might supplant humans as the dominant species.The creature in Mary Shelley's 1818 Frankenstein has also been considered an artificial being, for instance by the science fiction author Brian Aldiss.Such beings appeared, too, in classical antiquity.
 
 ## Plot devices
-Unlikely or without a plausible explanation of how this took place.
+Unlikely or without a plausible explanation of how this took place, where scientists in the real world deem those events unlikely.
 
 <img src="https://m.media-amazon.com/images/M/MV5BMTUxNzc0OTIxMV5BMl5BanBnXkFtZTgwNDI3NzU2NDE@._V1_.jpg" width=150>
 
