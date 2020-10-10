@@ -25,3 +25,5 @@ In other scenarios, humanity is able to keep control over the Earth, whether by 
 
 ### Frankenstein complex
 A common portrayal of AI in science fiction is the Frankenstein complex, a term coined by Asimov, where a robot turns on its creator. Fictional AI is notorious for extreme malicious compliance. 
+
+<img src="https://m.media-amazon.com/images/M/MV5BMzJiNTI3MjItMGJiMy00YzA1LTg2MTItZmE1ZmRhOWQ0NGY1XkEyXkFqcGdeQXVyOTk4MTM0NQ@@._V1_.jpg" width=100>
