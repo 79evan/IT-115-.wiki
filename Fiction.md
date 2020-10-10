@@ -1,7 +1,7 @@
 The notion of advanced robots with human-like intelligence dates back at least to 1872 with Samuel Butler and his novel Erewhon. This drew on an earlier (1863) article of his, "Darwin among the Machines", where he raised the question of the evolution of consciousness among self-replicating machines that might supplant humans as the dominant species.The creature in Mary Shelley's 1818 Frankenstein has also been considered an artificial being, for instance by the science fiction author Brian Aldiss.Such beings appeared, too, in classical antiquity.
 
 ## Plot devices
-Unlikely or without a plausible explanation of how this took place
+Unlikely or without a plausible explanation of how this took place.
 
 ## Utopian
 Optimistic visions of the future of artificial intelligence are possible in science fiction. One of the best-known is Iain Banks's Culture series of novels, which portray a utopian, post-scarcity space society of humanoids, aliens, and advanced beings with artificial intelligence living in socialist habitats across the Milky Way.
@@ -21,6 +21,7 @@ In tales of AI rebellion, the worst of all scenarios happens, as the intelligent
 ### AI-controlled societies
 The motive behind the AI revolution is often more than the simple quest for power or a superiority complex. Robots may revolt to become the "guardian" of humanity. Alternatively, humanity may intentionally relinquish some control, fearful of its own destructive nature. 
 
+<img src="https://m.media-amazon.com/images/M/MV5BZWVlYzU2ZjQtZmNkMi00OTc3LTkwZmYtZDVjNmY4OWFmZGJlXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_.jpg" width=100>
 
 ### Human dominance
 In other scenarios, humanity is able to keep control over the Earth, whether by banning AI, by designing robots to be submissive (as in Asimov's works), or by having humans merge with robots. 
