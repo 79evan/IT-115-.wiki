@@ -3,12 +3,9 @@ has close connections to AI because both use concepts that have the same names a
 
 According to Russell & Norvig 2003 the philosophy of artificial intelligence attempts to answer such questions as follows:
 
-Can a machine act intelligently? Can it solve any problem that a person would solve by thinking?
-Are human intelligence and machine intelligence the same? Is the human brain essentially a computer?
-Can a machine have a mind, mental states, and consciousness in the same sense that a human being can? Can it feel how things are?
-
-
-The fast paced development of Artificial Intelligence raised few ethical issues.
+> Can a machine act intelligently? Can it solve any problem that a person would solve by thinking?
+> Are human intelligence and machine intelligence the same? Is the human brain essentially a computer?
+> Can a machine have a mind, mental states, and consciousness in the same sense that a human being can? Can it feel how things are?
 
 Questions like these reflect the divergent interests of AI researchers, cognitive scientists and philosophers respectively. The scientific answers to these questions depend on the definition of "intelligence" and "consciousness" and exactly which "machines" are under discussion.
 
