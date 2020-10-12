@@ -1,6 +1,6 @@
 # Welcome to the IT-115 Wiki!
 ## Group Wiki on AI
-
+![](https://i1.wp.com/sitn.hms.harvard.edu/wp-content/uploads/2017/08/Half-machine-half-human-brain-2.jpg?w=960)
 ## [Table of Contents](https://github.com/79evan/IT-115-/wiki/TOC#ai-table-of-contents)
 
 [Brief History of AI - Hsu-Sheng Ko](https://github.com/79evan/IT-115-/wiki/History)
