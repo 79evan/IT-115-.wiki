@@ -1,2 +1,3 @@
 # A Brief History of AI
 
+The idea of inanimate objects coming to life as intelligent beings has been around for a long time. The ancient Greeks had myths about robots, and Chinese and Egyptian engineers built automatons. However, the idea of modern AI as we known it can be traced to classical philosophers' attempts to describe human thinking as a symbolic system, which led to the study of mathematical logic. Alan Turing, a British scientist, published a paper named "Computing Machinery and Intelligence" in 1950 and established the logical framework of modern AI. The field of AI wasn't formally founded until 1956, at a conference at Dartmouth College, where the term "artificial intelligence" was coined by John McCarthy.
