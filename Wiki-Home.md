@@ -3,6 +3,8 @@
 
 ## [Table of Contents](https://github.com/79evan/IT-115-/wiki/TOC#ai-table-of-contents)
 
+[Brief History of AI - Hsu-Sheng Ko](https://github.com/79evan/IT-115-/wiki/History)
+
 [Basics of AI - Hsu-Sheng Ko](https://github.com/79evan/IT-115-/wiki/Basics)
 
 [Benefits & Challenges - Malik Waller](https://github.com/79evan/IT-115-/wiki/Benefits-&-Challenges)
