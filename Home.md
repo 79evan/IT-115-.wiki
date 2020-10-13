@@ -9,6 +9,8 @@
 
 [Benefits & Challenges - Malik Waller](https://github.com/79evan/IT-115-/wiki/Benefits-&-Challenges)
 
+[Impact - Morgan Bligh] (https://github.com/79evan/IT-115-/wiki/Impact)
+
 [Ethics & Philosophy - Damilya Kassymbekova](https://github.com/79evan/IT-115-/wiki/Ethics-&-Philosophy)
 
 [Fiction & Pop Culture - Damilya Kassymbekova](https://github.com/79evan/IT-115-/wiki/Fiction-&-Pop-Culture)
