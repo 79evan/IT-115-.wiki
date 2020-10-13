@@ -14,9 +14,11 @@
 [Approach and Implementation - Evan Mehl-Laituri](https://github.com/79evan/IT-115-/wiki/Implementations)
 
 [Ethics & Philosophy - Damilya Kassymbekova](https://github.com/79evan/IT-115-/wiki/Ethics-&-Philosophy)
+
 Exploring the foundations, scope, and the limits of AI from the perspective of ethics and philosophy.
 
 [Fiction & Pop Culture - Damilya Kassymbekova](https://github.com/79evan/IT-115-/wiki/Fiction-&-Pop-Culture)
+
 AI representation in fiction, types of AI plot mechanisms, and narratives.
 
 ## Introduction
