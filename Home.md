@@ -26,4 +26,4 @@ Exploring the foundations, scope, and the limits of AI from the perspective of e
 AI representation in fiction, types of AI plot mechanisms, and narratives.
 
 ## Introduction
-In this Wiki page, we discover how artificial intelligence works: from the very genesis of "machines with mind" to the benefits, and impact AI has on today's life. We also cover its limits, philosophical and ethical questions related to AI, and representation in modern media.
+In this Wiki page, we discover how artificial intelligence works: from the very genesis of "machines with mind" to the benefits and impact AI has on today's life. We also cover its limits, philosophical and ethical questions related to AI, and representation in modern media.
