@@ -14,6 +14,7 @@ There are many approaches to AI from various field of science which have been ut
     The sub-symbolic approach was a response to the stall in the 1980s.  The method abandons any rigid structure that attempts to                 represent knowledge. This can be in the form of embodied intelligence or similar soft comporting. Embodied methods tend to rely mostly on skill acquisition or exploration methods. Soft computing is an early example what we now call rural networks which relies on fuzzy logical and other system theory based approaches.
 
 * ### Statistical
+  There are many types of statistical modeling including Bayesian, Mrkov models, linear and KNN regression analysis. These statistical learning tools can broadly be broken up into supervised or unsupervised. 
 
 
 ## Applications
@@ -22,7 +23,9 @@ The most widespread non web based use of AI are in the transportation, manufactu
   This is a large space for AI and we are already seeing self-driving cars and cargo transport. We also see the begining of drone delivery services being tested.
 * ### IOT interface
   We see this with interfaces like Siri and Alexa. These are voice integrated internet interfaces to navigate web resources.
-* ### Curation
+* ### Curation  
+  This is at the heart of many of the largest e-commerce sites like Youtube, Amazon, Netflix and Spotify just to name a few
 * ### Healthcare
+  Healthcare seems to have the broadest potential.  These possibilities stretch the entire breadth of the healthcare field. 
 
 ![](https://techvidvan.com/tutorials/wp-content/uploads/sites/2/2020/04/applications-of-AI.jpg) 
