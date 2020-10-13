@@ -20,7 +20,7 @@ How AI works on the most basic level, summarized in different subfields and appr
 
 [Impact - Morgan Bligh](https://github.com/79evan/IT-115-/wiki/Impact)
 
-[Approach and Implementation - Evan Mehl-Laituri](https://github.com/79evan/IT-115-/wiki/Approach-and-Implementation)
+[Approach & Implementation - Evan Mehl-Laituri](https://github.com/79evan/IT-115-/wiki/Approach-&-Implementation)
 
 [Ethics & Philosophy - Damilya Kassymbekova](https://github.com/79evan/IT-115-/wiki/Ethics-&-Philosophy)
 
