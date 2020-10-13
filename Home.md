@@ -11,7 +11,7 @@
 
 [Impact - Morgan Bligh](https://github.com/79evan/IT-115-/wiki/Impact)
 
-[Implementations - Evan Mehl-Laituri](https://github.com/79evan/IT-115-/wiki/Implementations)
+[Approach and Implementation - Evan Mehl-Laituri](https://github.com/79evan/IT-115-/wiki/Implementations)
 
 [Ethics & Philosophy - Damilya Kassymbekova](https://github.com/79evan/IT-115-/wiki/Ethics-&-Philosophy)
 
