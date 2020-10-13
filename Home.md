@@ -9,7 +9,7 @@ When the idea of AI started and how it evolved into the AI as we know it today.
 
 [Basics of AI - Hsu-Sheng Ko](https://github.com/79evan/IT-115-/wiki/Basics)
 
-How AI works on the most basic level summarized in different subfields and approaches.
+How AI works on the most basic level, summarized in different subfields and approaches.
 
 [Benefits & Challenges - Malik Waller](https://github.com/79evan/IT-115-/wiki/Benefits-&-Challenges)
 
