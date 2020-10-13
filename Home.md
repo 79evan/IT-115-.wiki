@@ -4,10 +4,12 @@
 ## [Table of Contents](https://github.com/79evan/IT-115-/wiki/TOC#ai-table-of-contents)
 
 [Brief History of AI - Hsu-Sheng Ko](https://github.com/79evan/IT-115-/wiki/History)
+
 When the idea of AI began and evolved into the AI as we know it today.
 
 [Basics of AI - Hsu-Sheng Ko](https://github.com/79evan/IT-115-/wiki/Basics)
-How AI works on the most basic level summarized in different methods and approaches.
+
+How AI works on the most basic level summarized in different subfields and approaches.
 
 [Benefits & Challenges - Malik Waller](https://github.com/79evan/IT-115-/wiki/Benefits-&-Challenges)
 
