@@ -4,8 +4,10 @@
 ## [Table of Contents](https://github.com/79evan/IT-115-/wiki/TOC#ai-table-of-contents)
 
 [Brief History of AI - Hsu-Sheng Ko](https://github.com/79evan/IT-115-/wiki/History)
+When the idea of AI began and evolved into the AI as we know it today.
 
 [Basics of AI - Hsu-Sheng Ko](https://github.com/79evan/IT-115-/wiki/Basics)
+How AI works on the most basic level summarized in different methods and approaches.
 
 [Benefits & Challenges - Malik Waller](https://github.com/79evan/IT-115-/wiki/Benefits-&-Challenges)
 
@@ -22,4 +24,4 @@ Exploring the foundations, scope, and the limits of AI from the perspective of e
 AI representation in fiction, types of AI plot mechanisms, and narratives.
 
 ## Introduction
-In this work we discover how artificial intelligence works: from the very genesis of "machines with mind" to the benefits, and impact AI has on today's life. We also cover limits and philosophical, and ethical questions related to AI. What frives the plot in current movies with AI.
+In this work we discover how artificial intelligence works: from the very genesis of "machines with mind" to the benefits, and impact AI has on today's life. We also cover limits and philosophical, and ethical questions related to AI. What thrives the plot in current movies with AI.
