@@ -1,14 +1,17 @@
-# AI Table of Contents
+# Table of Contents
 
-* [Brief History of AI](https://github.com/79evan/IT-115-/wiki/History)
+[Brief History of AI](https://github.com/79evan/IT-115-/wiki/History)
 
-* [Basics of AI](https://github.com/79evan/IT-115-/wiki/Basics)
+[Basics of AI](https://github.com/79evan/IT-115-/wiki/Basics)
 
-* [Benefits & Challenges](https://github.com/79evan/IT-115-/wiki/Benefits-&-Challenges)
+[Benefits & Challenges](https://github.com/79evan/IT-115-/wiki/Benefits-&-Challenges)
 
-* [Ethics & Philosophy](https://github.com/79evan/IT-115-/wiki/Ethics-&-Philosophy)
+[Impact](https://github.com/79evan/IT-115-/wiki/Impact)
 
-* [Fiction & Pop Culture](https://github.com/79evan/IT-115-/wiki/Fiction-&-Pop-Culture)
+[Approach & Implementation](https://github.com/79evan/IT-115-/wiki/Approach-and-Implementation)
 
-* [Impact](https://github.com/79evan/IT-115-/wiki/Impact)
+[Ethics & Philosophy](https://github.com/79evan/IT-115-/wiki/Ethics-&-Philosophy)
+
+[Fiction & Pop Culture](https://github.com/79evan/IT-115-/wiki/Fiction-&-Pop-Culture)
+
 
