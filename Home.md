@@ -5,7 +5,7 @@
 
 [Brief History of AI - Hsu-Sheng Ko](https://github.com/79evan/IT-115-/wiki/History)
 
-When the idea of AI started and how it evolved into the AI as we know today.
+When the idea of AI started and how it evolved into the AI as we know it today.
 
 [Basics of AI - Hsu-Sheng Ko](https://github.com/79evan/IT-115-/wiki/Basics)
 
