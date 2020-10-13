@@ -14,8 +14,10 @@
 [Approach and Implementation - Evan Mehl-Laituri](https://github.com/79evan/IT-115-/wiki/Implementations)
 
 [Ethics & Philosophy - Damilya Kassymbekova](https://github.com/79evan/IT-115-/wiki/Ethics-&-Philosophy)
+Exploring the foundations, scope, and the limits of AI from the perspective of ethics and philosophy.
 
 [Fiction & Pop Culture - Damilya Kassymbekova](https://github.com/79evan/IT-115-/wiki/Fiction-&-Pop-Culture)
+AI representation in fiction, types of AI plot mechanisms, and narratives.
 
 ## Introduction
-(brief intro here)
+In this work we discover how artificial intelligence works: from the very genesis of "machines with mind" to the benefits, and impact AI has on today's life. We also cover limits and philosophical, and ethical questions related to AI. What frives the plot in current movies with AI.
