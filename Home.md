@@ -21,6 +21,7 @@ How AI works on the most basic level, summarized in different subfields and appr
 [Impact - Morgan Bligh](https://github.com/79evan/IT-115-/wiki/Impact)
 
 [Applications - Evan Mehl-Laituri](https://github.com/79evan/IT-115-/wiki/Applications)
+Explores the breadth of AI applications
 
 [Ethics & Philosophy - Damilya Kassymbekova](https://github.com/79evan/IT-115-/wiki/Ethics-&-Philosophy)
 
