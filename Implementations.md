@@ -15,11 +15,13 @@ There are many approaches to AI from various field of science which have been ut
 
 * ### Statistical
 
+
 ## Applications
-The most widespread non web based use of AI are in the transportation, manufacturing, healthcare, entertainment and sports Industry. The use of AI is expanding rapidly across a wide range of industries.
+The most widespread non web based use of AI are in the transportation, manufacturing, healthcare, entertainment and sports Industry. The use of AI is expanding rapidly across a wide range of industries. Below is short list of some of the currently most prevelant examples of AI.
 * ### Transportation
-  This is a large space for AI and we are already seeing self-driving cars and cargo transport.
+  This is a large space for AI and we are already seeing self-driving cars and cargo transport. We also see the begining of drone delivery services being tested.
 * ### IOT interface
+  We see this with interfaces like Siri and Alexa. These are voice integrated internet interfaces to navigate web resources.
 * ### Curation
 * ### Healthcare
 
